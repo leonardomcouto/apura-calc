@@ -20,9 +20,9 @@
 /* ---- Faixa verde com a marca e a linha dourada ---- */
 
 .relatorio-faixa {
-  background: var(--cabecalho-fundo);
-  color: #fff;
-  border-bottom: 4px solid var(--ouro);
+  background: #E2F2D8;
+  color: #333;
+  border-bottom: 4px solid #B8D5A0;
   padding: 18px 22px;
   display: flex;
   justify-content: space-between;
@@ -68,7 +68,7 @@
 
 .demonstrativo h2 {
   font-size: 14.5px;
-  color: var(--verde);
+  color: #E2F2D8;
   margin: 18px 0 4px;
 }
 
