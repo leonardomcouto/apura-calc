@@ -1,0 +1,47 @@
+name: Sincronizar com upstream (plsleite/apura)
+
+on:
+  schedule:
+    # Toda segunda-feira às 10h (Brasília)
+    - cron: '0 13 * * 1'
+  workflow_dispatch:  # permitir trigger manual
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure Git
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "noreply@github.com"
+
+      - name: Add upstream
+        run: git remote add upstream https://github.com/plsleite/apura.git
+
+      - name: Fetch upstream
+        run: git fetch upstream main
+
+      - name: Merge upstream
+        run: |
+          git merge upstream/main --no-edit || (
+            echo "Conflito ao sincronizar. Revisar manualmente."
+            exit 1
+          )
+
+      - name: Push
+        run: git push origin main
+        if: success()
+
+      - name: Notify on conflict
+        if: failure()
+        run: |
+          echo "⚠️ Conflito ao sincronizar com upstream (plsleite/apura)."
+          echo "Favor revisar manualmente no branch 'main'."

@@ -22,7 +22,7 @@
   --aviso-fundo: #fff8e1;
   --aviso-borda: #d8bb73;
   /* fundo das linhas recém-lançadas em lote, que se apaga em seguida (§20.5) */
-  --destaque-do-lote: #dcf2e3;
+  --destaque-do-lote: #E2F2D8;
   --foco: #1fa463;
   --titulos: "Ubuntu", "Segoe UI", system-ui, sans-serif;
   --corpo: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
@@ -55,7 +55,7 @@
     --cabecalho-texto: #ffffff;
     --aviso-fundo: #2a2410;
     --aviso-borda: #a88d4a;
-    --destaque-do-lote: #1c3d27;
+    --destaque-do-lote: #4A6B28;
     --foco: #5cc385;
     color-scheme: dark;
   }
@@ -75,7 +75,7 @@
   --cabecalho-texto: #ffffff;
   --aviso-fundo: #2a2410;
   --aviso-borda: #a88d4a;
-  --destaque-do-lote: #1c3d27;
+  --destaque-do-lote: #4A6B28;
   --foco: #5cc385;
   color-scheme: dark;
 }
