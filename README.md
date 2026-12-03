@@ -1,3 +1,9 @@
+
+# Inspiração
+Este Sistema foi baseado no código fonte do [Apura](https://github.com/plsleite/apura), Sistema de Cálculos Judiciais da Defensoria Pública de Mato Grosso do Sul.
+
+---
+---
 # Apura
 
 Sistema de Cálculos Judiciais da Defensoria Pública de Mato Grosso do Sul.
